@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-22T20:51:27.156582+00:00",
+    "generatedAt": "2026-11-29T13:05:23.261901+00:00",
     "totalRecipes": 2015,
     "language": "es-ES",
     "device": "all",
@@ -552207,230 +552207,6 @@
       "is_paleo": false
     },
     {
-      "id": 457807,
-      "title": "Tortitas americanas",
-      "author": "Monsieur Cuisine Official",
-      "rating": 4.8,
-      "ratingCount": 8,
-      "prepTime": 35,
-      "totalTime": 35,
-      "difficulty": 1,
-      "portions": 10,
-      "portionUnit": "trozos",
-      "categories": [
-        "Tentempiés",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC2.0"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20073905/24870rezeptfoto.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "PARA 10 PORCIONES (15  Ø CM)",
-          "items": [
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            },
-            {
-              "qty": "300",
-              "unit": "g",
-              "name": "leche (fresca, 3,5 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "2",
-              "unit": "",
-              "name": "huevos grandes",
-              "note": ""
-            },
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "azúcar",
-              "note": ""
-            },
-            {
-              "qty": "200",
-              "unit": "g",
-              "name": "harina de repostería",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "levadura en polvo",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "pizca",
-              "name": "sal",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "ADEMÁS",
-          "items": [
-            {
-              "qty": "25",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Eche 50 g de mantequilla en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 50
-            }
-          ]
-        },
-        {
-          "step": 2,
-          "text": "Retire el medidor de la tapa del vaso.",
-          "settings": []
-        },
-        {
-          "step": 3,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 150,
-              "time_formatted": "2 min 30 s",
-              "temperature": 70,
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 4,
-          "text": "Vierta 300 g de leche.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 300
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Agregue 2 huevos grandes.",
-          "settings": []
-        },
-        {
-          "step": 6,
-          "text": "Eche 50 g de azúcar.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 50
-            }
-          ]
-        },
-        {
-          "step": 7,
-          "text": "Añada 200 g de harina.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 200
-            }
-          ]
-        },
-        {
-          "step": 8,
-          "text": "Eche 1 cdta. de levadura en polvo y 1 pizca de sal.",
-          "settings": []
-        },
-        {
-          "step": 9,
-          "text": "Ponga el medidor en la tapa del vaso.",
-          "settings": []
-        },
-        {
-          "step": 10,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 30,
-              "time_formatted": "30 s",
-              "speed": 4
-            }
-          ]
-        },
-        {
-          "step": 11,
-          "text": "Caliente ½ cdta. de mantequilla en una sartén.",
-          "settings": []
-        },
-        {
-          "step": 12,
-          "text": "Eche 1 cucharón de pasta y dore la tortita a fuego medio por ambos lados. Sáquela de la sartén y resérvela caliente.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "Siga preparando tortitas con el resto de la pasta hasta terminarla.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 127,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 14,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 6,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 4,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2026-03-11 06:01:53",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/tortitas-americanas-2",
-      "is_paleo": false
-    },
-    {
       "id": 10350952,
       "title": "Tortitas americanas",
       "author": "Monsieur Cuisine Official",
@@ -552661,6 +552437,230 @@
       ],
       "lastUpdated": "2026-02-06 12:38:54",
       "url": "https://www.monsieur-cuisine.com/es/recipe/pancakes-americanos",
+      "is_paleo": false
+    },
+    {
+      "id": 457807,
+      "title": "Tortitas americanas",
+      "author": "Monsieur Cuisine Official",
+      "rating": 4.8,
+      "ratingCount": 8,
+      "prepTime": 35,
+      "totalTime": 35,
+      "difficulty": 1,
+      "portions": 10,
+      "portionUnit": "trozos",
+      "categories": [
+        "Tentempiés",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC2.0"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20073905/24870rezeptfoto.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "PARA 10 PORCIONES (15  Ø CM)",
+          "items": [
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            },
+            {
+              "qty": "300",
+              "unit": "g",
+              "name": "leche (fresca, 3,5 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "2",
+              "unit": "",
+              "name": "huevos grandes",
+              "note": ""
+            },
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "azúcar",
+              "note": ""
+            },
+            {
+              "qty": "200",
+              "unit": "g",
+              "name": "harina de repostería",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "levadura en polvo",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "pizca",
+              "name": "sal",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "ADEMÁS",
+          "items": [
+            {
+              "qty": "25",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Eche 50 g de mantequilla en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "text": "Retire el medidor de la tapa del vaso.",
+          "settings": []
+        },
+        {
+          "step": 3,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 150,
+              "time_formatted": "2 min 30 s",
+              "temperature": 70,
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "text": "Vierta 300 g de leche.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Agregue 2 huevos grandes.",
+          "settings": []
+        },
+        {
+          "step": 6,
+          "text": "Eche 50 g de azúcar.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "text": "Añada 200 g de harina.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "text": "Eche 1 cdta. de levadura en polvo y 1 pizca de sal.",
+          "settings": []
+        },
+        {
+          "step": 9,
+          "text": "Ponga el medidor en la tapa del vaso.",
+          "settings": []
+        },
+        {
+          "step": 10,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 30,
+              "time_formatted": "30 s",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "text": "Caliente ½ cdta. de mantequilla en una sartén.",
+          "settings": []
+        },
+        {
+          "step": 12,
+          "text": "Eche 1 cucharón de pasta y dore la tortita a fuego medio por ambos lados. Sáquela de la sartén y resérvela caliente.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "Siga preparando tortitas con el resto de la pasta hasta terminarla.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 127,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 14,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 6,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 4,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2026-03-11 06:01:53",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/tortitas-americanas-2",
       "is_paleo": false
     },
     {
