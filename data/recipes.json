@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T13:05:23.261901+00:00",
+    "generatedAt": "2026-12-06T13:02:10.060930+00:00",
     "totalRecipes": 2015,
     "language": "es-ES",
     "device": "all",
@@ -161967,230 +161967,6 @@
       "is_paleo": false
     },
     {
-      "id": 460210,
-      "title": "Espaguetis a la carbonara",
-      "author": "Monsieur Cuisine Official",
-      "rating": 4.8,
-      "ratingCount": 6,
-      "prepTime": 15,
-      "totalTime": 15,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Platos principales",
-        "Cenas"
-      ],
-      "tags": [
-        "Cenas"
-      ],
-      "devices": [
-        "MC2.0"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20110425/24986rezeptfoto.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "350",
-              "unit": "g",
-              "name": "espaguetis",
-              "note": ""
-            },
-            {
-              "qty": "¼",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "200",
-              "unit": "g",
-              "name": "pecorino en una pieza (48 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos, frescos",
-              "note": ""
-            },
-            {
-              "qty": "4",
-              "unit": "",
-              "name": "yema de huevo mediano, fresco",
-              "note": ""
-            },
-            {
-              "qty": "2",
-              "unit": "pizcas",
-              "name": "pimienta, negra, molida",
-              "note": ""
-            },
-            {
-              "qty": "150",
-              "unit": "g",
-              "name": "panceta en una pieza, entreverada",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Pese 350 g de espaguetis.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 350
-            }
-          ]
-        },
-        {
-          "step": 2,
-          "text": "Cueza los espaguetis con ¼ de cdta. de sal según las indicaciones del envase. Cuando añada sal, tenga en cuenta que la pasta ya quedará bien sazonada gracias a la panceta y al pecorino.",
-          "settings": []
-        },
-        {
-          "step": 3,
-          "text": "Trocee 200 g de queso pecorino y échelo en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 200
-            }
-          ]
-        },
-        {
-          "step": 4,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 10
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Reserve la mitad del pecorino en un cuenco.",
-          "settings": []
-        },
-        {
-          "step": 6,
-          "text": "Ponga en el vaso 1 huevo mediano, 4 yemas de huevos medianos y 2 buenas pizcas de pimienta.",
-          "settings": []
-        },
-        {
-          "step": 7,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 5
-            }
-          ]
-        },
-        {
-          "step": 8,
-          "text": "Pase la salsa de queso y huevo a una fuente y lave el vaso.",
-          "settings": []
-        },
-        {
-          "step": 9,
-          "text": "Corte 150 g de panceta entreverada en dados o tiras y póngalas en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 150
-            }
-          ]
-        },
-        {
-          "step": 10,
-          "text": "Retire el medidor de la tapa del vaso.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "roasting",
-              "mode_name": "Rehogar / Sofreír",
-              "reverse": false,
-              "time_sec": 420,
-              "time_formatted": "7 min",
-              "temperature": 130
-            }
-          ]
-        },
-        {
-          "step": 12,
-          "text": "Deje que la panceta se entibie sobre papel de cocina.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "Ponga la panceta en la fuente y mézclela bien con la salsa.",
-          "settings": []
-        },
-        {
-          "step": 14,
-          "text": "Escurra la pasta, échela también en la fuente y mézclelo todo bien.",
-          "settings": []
-        },
-        {
-          "step": 15,
-          "text": "Sirva los espaguetis a la carbonara enseguida, con el pecorino reservado y pimienta por encima.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 713,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 71,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 35,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 30,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2024-12-07 10:08:59",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/espaguetis-a-la-carbonara-2",
-      "is_paleo": false
-    },
-    {
       "id": 10355593,
       "title": "Espaguetis a la carbonara",
       "author": "Monsieur Cuisine Official",
@@ -162419,6 +162195,230 @@
       ],
       "lastUpdated": "2026-01-14 11:52:12",
       "url": "https://www.monsieur-cuisine.com/es/recipe/spaghetti-alla-carbonara-20",
+      "is_paleo": false
+    },
+    {
+      "id": 460210,
+      "title": "Espaguetis a la carbonara",
+      "author": "Monsieur Cuisine Official",
+      "rating": 4.8,
+      "ratingCount": 6,
+      "prepTime": 15,
+      "totalTime": 15,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Platos principales",
+        "Cenas"
+      ],
+      "tags": [
+        "Cenas"
+      ],
+      "devices": [
+        "MC2.0"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20110425/24986rezeptfoto.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "350",
+              "unit": "g",
+              "name": "espaguetis",
+              "note": ""
+            },
+            {
+              "qty": "¼",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "200",
+              "unit": "g",
+              "name": "pecorino en una pieza (48 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos, frescos",
+              "note": ""
+            },
+            {
+              "qty": "4",
+              "unit": "",
+              "name": "yema de huevo mediano, fresco",
+              "note": ""
+            },
+            {
+              "qty": "2",
+              "unit": "pizcas",
+              "name": "pimienta, negra, molida",
+              "note": ""
+            },
+            {
+              "qty": "150",
+              "unit": "g",
+              "name": "panceta en una pieza, entreverada",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Pese 350 g de espaguetis.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "text": "Cueza los espaguetis con ¼ de cdta. de sal según las indicaciones del envase. Cuando añada sal, tenga en cuenta que la pasta ya quedará bien sazonada gracias a la panceta y al pecorino.",
+          "settings": []
+        },
+        {
+          "step": 3,
+          "text": "Trocee 200 g de queso pecorino y échelo en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Reserve la mitad del pecorino en un cuenco.",
+          "settings": []
+        },
+        {
+          "step": 6,
+          "text": "Ponga en el vaso 1 huevo mediano, 4 yemas de huevos medianos y 2 buenas pizcas de pimienta.",
+          "settings": []
+        },
+        {
+          "step": 7,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "text": "Pase la salsa de queso y huevo a una fuente y lave el vaso.",
+          "settings": []
+        },
+        {
+          "step": 9,
+          "text": "Corte 150 g de panceta entreverada en dados o tiras y póngalas en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 150
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "text": "Retire el medidor de la tapa del vaso.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "roasting",
+              "mode_name": "Rehogar / Sofreír",
+              "reverse": false,
+              "time_sec": 420,
+              "time_formatted": "7 min",
+              "temperature": 130
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "text": "Deje que la panceta se entibie sobre papel de cocina.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "Ponga la panceta en la fuente y mézclela bien con la salsa.",
+          "settings": []
+        },
+        {
+          "step": 14,
+          "text": "Escurra la pasta, échela también en la fuente y mézclelo todo bien.",
+          "settings": []
+        },
+        {
+          "step": 15,
+          "text": "Sirva los espaguetis a la carbonara enseguida, con el pecorino reservado y pimienta por encima.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 713,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 71,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 30,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2024-12-07 10:08:59",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/espaguetis-a-la-carbonara-2",
       "is_paleo": false
     },
     {
@@ -463536,6 +463536,189 @@
       "is_paleo": false
     },
     {
+      "id": 454106,
+      "title": "Salsa holandesa",
+      "author": "Monsieur Cuisine Official",
+      "rating": 0.0,
+      "ratingCount": 0,
+      "prepTime": 10,
+      "totalTime": 64,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Tentempiés"
+      ],
+      "tags": [],
+      "devices": [
+        "MC2.0"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/28140110/24382rezeptfoto.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "180",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            },
+            {
+              "qty": "3",
+              "unit": "unidades",
+              "name": "yema de huevo mediano, fresco",
+              "note": ""
+            },
+            {
+              "qty": "20",
+              "unit": "g",
+              "name": "caldo de ave, preparado",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "sal, para condimentar",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "pimienta, para condimentar",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "zumo de limón, para condimentar",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Deje que todos los ingredientes se pongan a temperatura ambiente.",
+          "settings": []
+        },
+        {
+          "step": 2,
+          "text": "Trocee 180 g de mantequilla y échela en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 180
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 360,
+              "time_formatted": "6 min",
+              "temperature": 70,
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "text": "Pase la mantequilla derretida a un cuenco y deje enfriar el vaso 10 minutos.",
+          "settings": []
+        },
+        {
+          "step": 5,
+          "text": "Coloque el accesorio para remover.",
+          "settings": []
+        },
+        {
+          "step": 6,
+          "text": "Eche en el vaso las yemas de 3 huevos medianos muy frescos y 2 cdas. de caldo de ave a temperatura ambiente o de vino blanco.",
+          "settings": []
+        },
+        {
+          "step": 7,
+          "text": "En el siguiente paso, transcurridos 3 minutos vierta muy despacio la mantequilla enfriada sobre la tapa (el medidor tiene que estar puesto) para que caiga gota a gota en el vaso.",
+          "settings": []
+        },
+        {
+          "step": 8,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 480,
+              "time_formatted": "8 min",
+              "temperature": 70,
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "text": "Aderece al gusto la salsa con sal, pimienta y 1 cdta. de zumo de limón.",
+          "settings": []
+        },
+        {
+          "step": 10,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 10,
+              "time_formatted": "10 s",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "text": "Sirva la salsa holandesa enseguida.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 320,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 0,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 34,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2023-08-07 23:14:38",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/salsa-holandesa-2",
+      "is_paleo": false
+    },
+    {
       "id": 10355587,
       "title": "Salsa Holandesa",
       "author": "Monsieur Cuisine Official",
@@ -463733,189 +463916,6 @@
       ],
       "lastUpdated": "2025-12-30 14:36:11",
       "url": "https://www.monsieur-cuisine.com/es/recipe/salsa-holandesa-2-380cN",
-      "is_paleo": false
-    },
-    {
-      "id": 454106,
-      "title": "Salsa holandesa",
-      "author": "Monsieur Cuisine Official",
-      "rating": 0.0,
-      "ratingCount": 0,
-      "prepTime": 10,
-      "totalTime": 64,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Tentempiés"
-      ],
-      "tags": [],
-      "devices": [
-        "MC2.0"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/28140110/24382rezeptfoto.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "180",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            },
-            {
-              "qty": "3",
-              "unit": "unidades",
-              "name": "yema de huevo mediano, fresco",
-              "note": ""
-            },
-            {
-              "qty": "20",
-              "unit": "g",
-              "name": "caldo de ave, preparado",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "sal, para condimentar",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "pimienta, para condimentar",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "zumo de limón, para condimentar",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Deje que todos los ingredientes se pongan a temperatura ambiente.",
-          "settings": []
-        },
-        {
-          "step": 2,
-          "text": "Trocee 180 g de mantequilla y échela en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 180
-            }
-          ]
-        },
-        {
-          "step": 3,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 360,
-              "time_formatted": "6 min",
-              "temperature": 70,
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 4,
-          "text": "Pase la mantequilla derretida a un cuenco y deje enfriar el vaso 10 minutos.",
-          "settings": []
-        },
-        {
-          "step": 5,
-          "text": "Coloque el accesorio para remover.",
-          "settings": []
-        },
-        {
-          "step": 6,
-          "text": "Eche en el vaso las yemas de 3 huevos medianos muy frescos y 2 cdas. de caldo de ave a temperatura ambiente o de vino blanco.",
-          "settings": []
-        },
-        {
-          "step": 7,
-          "text": "En el siguiente paso, transcurridos 3 minutos vierta muy despacio la mantequilla enfriada sobre la tapa (el medidor tiene que estar puesto) para que caiga gota a gota en el vaso.",
-          "settings": []
-        },
-        {
-          "step": 8,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 480,
-              "time_formatted": "8 min",
-              "temperature": 70,
-              "speed": 3
-            }
-          ]
-        },
-        {
-          "step": 9,
-          "text": "Aderece al gusto la salsa con sal, pimienta y 1 cdta. de zumo de limón.",
-          "settings": []
-        },
-        {
-          "step": 10,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 10,
-              "time_formatted": "10 s",
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 11,
-          "text": "Sirva la salsa holandesa enseguida.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 320,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 0,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 34,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 3,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2023-08-07 23:14:38",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/salsa-holandesa-2",
       "is_paleo": false
     },
     {
@@ -534805,336 +534805,6 @@
       "is_paleo": false
     },
     {
-      "id": 469005,
-      "title": "Tarta francesa de calabacín",
-      "author": "Monsieur Cuisine Official",
-      "rating": 4.4,
-      "ratingCount": 28,
-      "prepTime": 20,
-      "totalTime": 85,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Tentempiés",
-        "Platos principales",
-        "Cenas",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Platos principales",
-        "Cenas",
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC2.0",
-        "MC3.0"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16203008/27602rezeptfoto.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "PARA LA MASA QUEBRADA",
-          "items": [
-            {
-              "qty": "½",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "200",
-              "unit": "g",
-              "name": "harina de repostería",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            },
-            {
-              "qty": "100",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "PARA EL RELLENO",
-          "items": [
-            {
-              "qty": "100",
-              "unit": "g",
-              "name": "queso comté (45 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "100",
-              "unit": "g",
-              "name": "queso fresco de cabra (45 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            },
-            {
-              "qty": "3",
-              "unit": "",
-              "name": "ramitas de tomillo",
-              "note": ""
-            },
-            {
-              "qty": "10",
-              "unit": "g",
-              "name": "mostaza, a la antigua",
-              "note": ""
-            },
-            {
-              "qty": "½",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "3",
-              "unit": "pizcas",
-              "name": "pimienta, negra, molida",
-              "note": ""
-            },
-            {
-              "qty": "300",
-              "unit": "g",
-              "name": "calabacines",
-              "note": ""
-            },
-            {
-              "qty": "250",
-              "unit": "g",
-              "name": "tomates",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Ponga ½ cdta. de sal en el vaso.",
-          "settings": []
-        },
-        {
-          "step": 2,
-          "text": "Añada 200 g de harina de repostería.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 200
-            }
-          ]
-        },
-        {
-          "step": 3,
-          "text": "Eche 1 huevo mediano.",
-          "settings": []
-        },
-        {
-          "step": 4,
-          "text": "Incorpore 100 g de mantequilla ablandada en trocitos.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 100
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "kneading",
-              "mode_name": "Amasar",
-              "reverse": false,
-              "time_sec": 120,
-              "time_formatted": "2 min"
-            }
-          ]
-        },
-        {
-          "step": 6,
-          "text": "Saque la masa del vaso, forme una bola con ella y déjela reposar en el frigorífico 30 minutos.",
-          "settings": []
-        },
-        {
-          "step": 7,
-          "text": "Lave el vaso.",
-          "settings": []
-        },
-        {
-          "step": 8,
-          "text": "Quite la corteza de un trozo de 100 g de queso comté (45 % M.G.), córtelo en dados de 3 cm y échelos en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 100
-            }
-          ]
-        },
-        {
-          "step": 9,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 8,
-              "time_formatted": "8 s",
-              "speed": 8
-            }
-          ]
-        },
-        {
-          "step": 10,
-          "text": "Pase el queso a un cuenco.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Ponga 100 g de queso fresco de cabra (45 % M.G.) en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 100
-            }
-          ]
-        },
-        {
-          "step": 12,
-          "text": "Añada 1 huevo mediano.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "Lave 3 ramitas de tomillo, sacúdalas para secarlas, arranque las hojitas de los tallos y agréguelas.",
-          "settings": []
-        },
-        {
-          "step": 14,
-          "text": "Incorpore 1 cdta. de mostaza a la antigua, ½ cdta. de sal y 3 pizcas de pimienta.",
-          "settings": []
-        },
-        {
-          "step": 15,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 10,
-              "time_formatted": "10 s",
-              "speed": 4
-            }
-          ]
-        },
-        {
-          "step": 16,
-          "text": "Precaliente el horno a 200 °C (con calor superior e inferior).",
-          "settings": []
-        },
-        {
-          "step": 17,
-          "text": "Limpie 2 calabacines pequeños (300 g), lávelos y séquelos.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 300
-            }
-          ]
-        },
-        {
-          "step": 18,
-          "text": "Corte los calabacines en rodajas de 0,5 cm de grosor.",
-          "settings": []
-        },
-        {
-          "step": 19,
-          "text": "Limpie 3 tomates medianos (250 g), lávelos y séquelos.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 250
-            }
-          ]
-        },
-        {
-          "step": 20,
-          "text": "Retire la parte central dura de los tomates y córtelos también en rodajas de 0,5 cm.",
-          "settings": []
-        },
-        {
-          "step": 21,
-          "text": "Extienda la masa en la encimera espolvoreada con harina y forre con ella el molde previamente engrasado. Recorte los bordes de la masa.",
-          "settings": []
-        },
-        {
-          "step": 22,
-          "text": "Reparta las rodajas de calabacín y tomate sobre la masa en forma de abanico y vierta por encima la mezcla de queso fresco y huevo.",
-          "settings": []
-        },
-        {
-          "step": 23,
-          "text": "A continuación, esparza el queso comté por encima y hornee la tarta 35 minutos.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 578,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 39,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 38,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 21,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2026-03-01 11:51:47",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/tarta-francesa-de-calabacin",
-      "is_paleo": false
-    },
-    {
       "id": 10351906,
       "title": "Tarta francesa de calabacín",
       "author": "Monsieur Cuisine Official",
@@ -535484,6 +535154,336 @@
       ],
       "lastUpdated": "2026-05-26 08:51:52",
       "url": "https://www.monsieur-cuisine.com/es/recipe/tarta-francesa-de-calabacin-3-TIiOJ",
+      "is_paleo": false
+    },
+    {
+      "id": 469005,
+      "title": "Tarta francesa de calabacín",
+      "author": "Monsieur Cuisine Official",
+      "rating": 4.4,
+      "ratingCount": 28,
+      "prepTime": 20,
+      "totalTime": 85,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Tentempiés",
+        "Platos principales",
+        "Cenas",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Platos principales",
+        "Cenas",
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC2.0",
+        "MC3.0"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16203008/27602rezeptfoto.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "PARA LA MASA QUEBRADA",
+          "items": [
+            {
+              "qty": "½",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "200",
+              "unit": "g",
+              "name": "harina de repostería",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            },
+            {
+              "qty": "100",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "PARA EL RELLENO",
+          "items": [
+            {
+              "qty": "100",
+              "unit": "g",
+              "name": "queso comté (45 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "100",
+              "unit": "g",
+              "name": "queso fresco de cabra (45 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            },
+            {
+              "qty": "3",
+              "unit": "",
+              "name": "ramitas de tomillo",
+              "note": ""
+            },
+            {
+              "qty": "10",
+              "unit": "g",
+              "name": "mostaza, a la antigua",
+              "note": ""
+            },
+            {
+              "qty": "½",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "3",
+              "unit": "pizcas",
+              "name": "pimienta, negra, molida",
+              "note": ""
+            },
+            {
+              "qty": "300",
+              "unit": "g",
+              "name": "calabacines",
+              "note": ""
+            },
+            {
+              "qty": "250",
+              "unit": "g",
+              "name": "tomates",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Ponga ½ cdta. de sal en el vaso.",
+          "settings": []
+        },
+        {
+          "step": 2,
+          "text": "Añada 200 g de harina de repostería.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "text": "Eche 1 huevo mediano.",
+          "settings": []
+        },
+        {
+          "step": 4,
+          "text": "Incorpore 100 g de mantequilla ablandada en trocitos.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "kneading",
+              "mode_name": "Amasar",
+              "reverse": false,
+              "time_sec": 120,
+              "time_formatted": "2 min"
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "text": "Saque la masa del vaso, forme una bola con ella y déjela reposar en el frigorífico 30 minutos.",
+          "settings": []
+        },
+        {
+          "step": 7,
+          "text": "Lave el vaso.",
+          "settings": []
+        },
+        {
+          "step": 8,
+          "text": "Quite la corteza de un trozo de 100 g de queso comté (45 % M.G.), córtelo en dados de 3 cm y échelos en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 8,
+              "time_formatted": "8 s",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "text": "Pase el queso a un cuenco.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Ponga 100 g de queso fresco de cabra (45 % M.G.) en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "text": "Añada 1 huevo mediano.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "Lave 3 ramitas de tomillo, sacúdalas para secarlas, arranque las hojitas de los tallos y agréguelas.",
+          "settings": []
+        },
+        {
+          "step": 14,
+          "text": "Incorpore 1 cdta. de mostaza a la antigua, ½ cdta. de sal y 3 pizcas de pimienta.",
+          "settings": []
+        },
+        {
+          "step": 15,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 10,
+              "time_formatted": "10 s",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "text": "Precaliente el horno a 200 °C (con calor superior e inferior).",
+          "settings": []
+        },
+        {
+          "step": 17,
+          "text": "Limpie 2 calabacines pequeños (300 g), lávelos y séquelos.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "text": "Corte los calabacines en rodajas de 0,5 cm de grosor.",
+          "settings": []
+        },
+        {
+          "step": 19,
+          "text": "Limpie 3 tomates medianos (250 g), lávelos y séquelos.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 250
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "text": "Retire la parte central dura de los tomates y córtelos también en rodajas de 0,5 cm.",
+          "settings": []
+        },
+        {
+          "step": 21,
+          "text": "Extienda la masa en la encimera espolvoreada con harina y forre con ella el molde previamente engrasado. Recorte los bordes de la masa.",
+          "settings": []
+        },
+        {
+          "step": 22,
+          "text": "Reparta las rodajas de calabacín y tomate sobre la masa en forma de abanico y vierta por encima la mezcla de queso fresco y huevo.",
+          "settings": []
+        },
+        {
+          "step": 23,
+          "text": "A continuación, esparza el queso comté por encima y hornee la tarta 35 minutos.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 578,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 39,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 38,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 21,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2026-03-01 11:51:47",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/tarta-francesa-de-calabacin",
       "is_paleo": false
     },
     {
@@ -543943,6 +543943,335 @@
       "is_paleo": false
     },
     {
+      "id": 10409086,
+      "title": "Tiramisú",
+      "author": "Monsieur Cuisine Official",
+      "rating": 0.0,
+      "ratingCount": 0,
+      "prepTime": 30,
+      "totalTime": 270,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "raciones",
+      "categories": [
+        "Postres",
+        "Cocina italiana",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Cocina italiana",
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC0.5"
+      ],
+      "image": "https://mc-web-user-content-cdn.tecpal.com/media-service-upload/images/20260602033606/VYayF-24995-rezeptfoto-thumbnail.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "60",
+              "unit": "g",
+              "name": "café, preparado",
+              "note": ""
+            },
+            {
+              "qty": "75",
+              "unit": "g",
+              "name": "azúcar",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            },
+            {
+              "qty": "250",
+              "unit": "g",
+              "name": "mascarpone (80 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "100",
+              "unit": "g",
+              "name": "bizcochos de soletilla",
+              "note": ""
+            },
+            {
+              "qty": "20",
+              "unit": "g",
+              "name": "cacao sin endulzar",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "ACCESORIOS",
+          "items": [
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "fuente para horno (15 x 15 cm)",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Llenar una taza con 60 g de café caliente recién preparado.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 60
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "text": "Endulzar el café con 15 g de azúcar y dejar enfriar.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "text": "Separar la clara de la yema de un huevo mediano frío sacado de la nevera. Poner la clara en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 4,
+          "text": "Colocar el accesorio batidor en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 5,
+          "text": "Pesar 30 g de azúcar por separado.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 30
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "text": "Retirar el vaso medidor de la tapa.",
+          "settings": []
+        },
+        {
+          "step": 7,
+          "text": "Como siguiente paso, después de 2 minutos, dejar caer el azúcar por la abertura de llenado del vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 8,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 240,
+              "time_formatted": "4 min",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "text": "Retirar el accesorio batidor.",
+          "settings": []
+        },
+        {
+          "step": 10,
+          "text": "Pasar la clara a punto de nieve a un bol, refrigerar y limpiar el vaso mezclador y el accesorio batidor.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Colocar el accesorio batidor en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 12,
+          "text": "Poner la yema en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "Añadir 30 g de azúcar.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 30
+            }
+          ]
+        },
+        {
+          "step": 14,
+          "text": "Colocar el vaso medidor en la tapa.",
+          "settings": []
+        },
+        {
+          "step": 15,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 60,
+              "time_formatted": "1 min",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "text": "Escurrir el suero del mascarpone frío de la nevera.",
+          "settings": []
+        },
+        {
+          "step": 17,
+          "text": "Poner 250 g de mascarpone (80 % M.G.) en el vaso mezclador.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 250
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "text": "Retirar el accesorio batidor.",
+          "settings": []
+        },
+        {
+          "step": 20,
+          "text": "Añadir la mezcla espumosa con el mascarpone a las claras a punto de nieve y mezclar con cuidado.",
+          "settings": []
+        },
+        {
+          "step": 21,
+          "text": "Extender una capa de la crema terminada en el fondo de un molde plano (aprox. 15 x 15 cm).",
+          "settings": []
+        },
+        {
+          "step": 22,
+          "text": "Pesar 100 g de bizcochos de soletilla.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "text": "Poner el café frío en un plato hondo.",
+          "settings": []
+        },
+        {
+          "step": 24,
+          "text": "Sumergir los bizcochos de soletilla muy brevemente en el café (asegurarse de que los bizcochos de soletilla no se ablanden demasiado) y colocarlos sobre la capa de crema.",
+          "settings": []
+        },
+        {
+          "step": 25,
+          "text": "Extender una capa de crema sobre los bizcochos de soletilla y alisar.",
+          "settings": []
+        },
+        {
+          "step": 26,
+          "text": "Colocar otra capa con los bizcochos de soletilla sumergidos brevemente en café - si la capa inferior de bizcochos de soletilla se colocó a lo largo, distribuir la segunda capa a lo ancho (o viceversa).",
+          "settings": []
+        },
+        {
+          "step": 27,
+          "text": "Pesar 20 g de cacao sin endulzar por separado.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "step": 28,
+          "text": "Untar de nuevo con la crema, alisar y espolvorear con cacao sin endulzar.",
+          "settings": []
+        },
+        {
+          "step": 29,
+          "text": "Dejar en la nevera al menos 4 horas antes de servir.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 425,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 37,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 10,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2026-06-25 10:08:17",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/tiramisu-88",
+      "is_paleo": false
+    },
+    {
       "id": 460370,
       "title": "Tiramisú",
       "author": "Monsieur Cuisine Official",
@@ -544335,335 +544664,6 @@
       ],
       "lastUpdated": "2023-08-07 02:08:13",
       "url": "https://www.monsieur-cuisine.com/es/recipe/tiramisu-3",
-      "is_paleo": false
-    },
-    {
-      "id": 10409086,
-      "title": "Tiramisú",
-      "author": "Monsieur Cuisine Official",
-      "rating": 0.0,
-      "ratingCount": 0,
-      "prepTime": 30,
-      "totalTime": 270,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "raciones",
-      "categories": [
-        "Postres",
-        "Cocina italiana",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Cocina italiana",
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC0.5"
-      ],
-      "image": "https://mc-web-user-content-cdn.tecpal.com/media-service-upload/images/20260602033606/VYayF-24995-rezeptfoto-thumbnail.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "60",
-              "unit": "g",
-              "name": "café, preparado",
-              "note": ""
-            },
-            {
-              "qty": "75",
-              "unit": "g",
-              "name": "azúcar",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            },
-            {
-              "qty": "250",
-              "unit": "g",
-              "name": "mascarpone (80 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "100",
-              "unit": "g",
-              "name": "bizcochos de soletilla",
-              "note": ""
-            },
-            {
-              "qty": "20",
-              "unit": "g",
-              "name": "cacao sin endulzar",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "ACCESORIOS",
-          "items": [
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "fuente para horno (15 x 15 cm)",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Llenar una taza con 60 g de café caliente recién preparado.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 60
-            }
-          ]
-        },
-        {
-          "step": 2,
-          "text": "Endulzar el café con 15 g de azúcar y dejar enfriar.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 15
-            }
-          ]
-        },
-        {
-          "step": 3,
-          "text": "Separar la clara de la yema de un huevo mediano frío sacado de la nevera. Poner la clara en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 4,
-          "text": "Colocar el accesorio batidor en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 5,
-          "text": "Pesar 30 g de azúcar por separado.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 30
-            }
-          ]
-        },
-        {
-          "step": 6,
-          "text": "Retirar el vaso medidor de la tapa.",
-          "settings": []
-        },
-        {
-          "step": 7,
-          "text": "Como siguiente paso, después de 2 minutos, dejar caer el azúcar por la abertura de llenado del vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 8,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 240,
-              "time_formatted": "4 min",
-              "speed": 4
-            }
-          ]
-        },
-        {
-          "step": 9,
-          "text": "Retirar el accesorio batidor.",
-          "settings": []
-        },
-        {
-          "step": 10,
-          "text": "Pasar la clara a punto de nieve a un bol, refrigerar y limpiar el vaso mezclador y el accesorio batidor.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Colocar el accesorio batidor en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 12,
-          "text": "Poner la yema en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "Añadir 30 g de azúcar.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 30
-            }
-          ]
-        },
-        {
-          "step": 14,
-          "text": "Colocar el vaso medidor en la tapa.",
-          "settings": []
-        },
-        {
-          "step": 15,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 60,
-              "time_formatted": "1 min",
-              "speed": 4
-            }
-          ]
-        },
-        {
-          "step": 16,
-          "text": "Escurrir el suero del mascarpone frío de la nevera.",
-          "settings": []
-        },
-        {
-          "step": 17,
-          "text": "Poner 250 g de mascarpone (80 % M.G.) en el vaso mezclador.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 250
-            }
-          ]
-        },
-        {
-          "step": 18,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 3
-            }
-          ]
-        },
-        {
-          "step": 19,
-          "text": "Retirar el accesorio batidor.",
-          "settings": []
-        },
-        {
-          "step": 20,
-          "text": "Añadir la mezcla espumosa con el mascarpone a las claras a punto de nieve y mezclar con cuidado.",
-          "settings": []
-        },
-        {
-          "step": 21,
-          "text": "Extender una capa de la crema terminada en el fondo de un molde plano (aprox. 15 x 15 cm).",
-          "settings": []
-        },
-        {
-          "step": 22,
-          "text": "Pesar 100 g de bizcochos de soletilla.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 100
-            }
-          ]
-        },
-        {
-          "step": 23,
-          "text": "Poner el café frío en un plato hondo.",
-          "settings": []
-        },
-        {
-          "step": 24,
-          "text": "Sumergir los bizcochos de soletilla muy brevemente en el café (asegurarse de que los bizcochos de soletilla no se ablanden demasiado) y colocarlos sobre la capa de crema.",
-          "settings": []
-        },
-        {
-          "step": 25,
-          "text": "Extender una capa de crema sobre los bizcochos de soletilla y alisar.",
-          "settings": []
-        },
-        {
-          "step": 26,
-          "text": "Colocar otra capa con los bizcochos de soletilla sumergidos brevemente en café - si la capa inferior de bizcochos de soletilla se colocó a lo largo, distribuir la segunda capa a lo ancho (o viceversa).",
-          "settings": []
-        },
-        {
-          "step": 27,
-          "text": "Pesar 20 g de cacao sin endulzar por separado.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 20
-            }
-          ]
-        },
-        {
-          "step": 28,
-          "text": "Untar de nuevo con la crema, alisar y espolvorear con cacao sin endulzar.",
-          "settings": []
-        },
-        {
-          "step": 29,
-          "text": "Dejar en la nevera al menos 4 horas antes de servir.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 425,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 37,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 25,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 10,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2026-06-25 10:08:17",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/tiramisu-88",
       "is_paleo": false
     },
     {
