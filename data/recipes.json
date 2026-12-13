@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-06T13:02:10.060930+00:00",
+    "generatedAt": "2026-12-13T18:55:17.378387+00:00",
     "totalRecipes": 2015,
     "language": "es-ES",
     "device": "all",
@@ -68821,6 +68821,247 @@
       "is_paleo": false
     },
     {
+      "id": 10409083,
+      "title": "Brownies",
+      "author": "Monsieur Cuisine Official",
+      "rating": 0.0,
+      "ratingCount": 0,
+      "prepTime": 8,
+      "totalTime": 63,
+      "difficulty": 1,
+      "portions": 8,
+      "portionUnit": "unidades",
+      "categories": [
+        "Respostería",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC0.5"
+      ],
+      "image": "https://mc-web-user-content-cdn.tecpal.com/media-service-upload/images/20260602033405/Wbo4D-brownies1-thumbnail.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "75",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            },
+            {
+              "qty": "100",
+              "unit": "g",
+              "name": "azúcar",
+              "note": ""
+            },
+            {
+              "qty": "40",
+              "unit": "g",
+              "name": "cacao sin endulzar",
+              "note": ""
+            },
+            {
+              "qty": "1/2",
+              "unit": "cucharadita",
+              "name": "esencia de vainilla",
+              "note": ""
+            },
+            {
+              "qty": "30",
+              "unit": "g",
+              "name": "harina de repostería",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "levadura en polvo",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "ACCESORIOS",
+          "items": [
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "molde rectangular 20 x 12 cm",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Dejar la mantequilla a temperatura ambiente.",
+          "settings": []
+        },
+        {
+          "step": 2,
+          "text": "Precalentar el horno a 180 °C (calor arriba y abajo).",
+          "settings": []
+        },
+        {
+          "step": 3,
+          "text": "Echar 75 g de mantequilla a temperatura ambiente en trozos en el vaso mezclador.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 75
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "text": "Añadir 100 g de azúcar.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Añadir 40 g de cacao sin endulzar.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 40
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "text": "Añadir 1/2 cucharadita de esencia de vainilla.",
+          "settings": []
+        },
+        {
+          "step": 7,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 300,
+              "time_formatted": "5 min",
+              "temperature": 90,
+              "speed": 1
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "text": "Pesar 30 g de harina de repostería en un bol por separado.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 30
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "text": "Pesar 5 g de levadura en polvo con la harina y mezclar.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "text": "Colocar el accesorio batidor en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Retirar el vaso medidor de la tapa.",
+          "settings": []
+        },
+        {
+          "step": 12,
+          "text": "Durante el paso siguiente, añadir 1 huevo mediano por el orificio de la tapa y, a continuación, incorporar la mezcla de harina y levadura en polvo cucharada a cucharada.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 120,
+              "time_formatted": "2 min",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "step": 14,
+          "text": "Extender la masa en un molde forrado con papel vegetal y hornear durante 20 minutos en el horno precalentado.",
+          "settings": []
+        },
+        {
+          "step": 15,
+          "text": "Dejar enfriar los brownies en el molde y luego cortarlos en trozos.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 137,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 17,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 3,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2026-06-24 17:35:51",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/brownies-55",
+      "is_paleo": false
+    },
+    {
       "id": 471860,
       "title": "Brownies",
       "author": "Monsieur Cuisine Official",
@@ -69148,247 +69389,6 @@
       ],
       "lastUpdated": "2025-07-25 16:10:56",
       "url": "https://www.monsieur-cuisine.com/es/recipe/brownies-2",
-      "is_paleo": false
-    },
-    {
-      "id": 10409083,
-      "title": "Brownies",
-      "author": "Monsieur Cuisine Official",
-      "rating": 0.0,
-      "ratingCount": 0,
-      "prepTime": 8,
-      "totalTime": 63,
-      "difficulty": 1,
-      "portions": 8,
-      "portionUnit": "unidades",
-      "categories": [
-        "Respostería",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC0.5"
-      ],
-      "image": "https://mc-web-user-content-cdn.tecpal.com/media-service-upload/images/20260602033405/Wbo4D-brownies1-thumbnail.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "75",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            },
-            {
-              "qty": "100",
-              "unit": "g",
-              "name": "azúcar",
-              "note": ""
-            },
-            {
-              "qty": "40",
-              "unit": "g",
-              "name": "cacao sin endulzar",
-              "note": ""
-            },
-            {
-              "qty": "1/2",
-              "unit": "cucharadita",
-              "name": "esencia de vainilla",
-              "note": ""
-            },
-            {
-              "qty": "30",
-              "unit": "g",
-              "name": "harina de repostería",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "levadura en polvo",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "ACCESORIOS",
-          "items": [
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "molde rectangular 20 x 12 cm",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Dejar la mantequilla a temperatura ambiente.",
-          "settings": []
-        },
-        {
-          "step": 2,
-          "text": "Precalentar el horno a 180 °C (calor arriba y abajo).",
-          "settings": []
-        },
-        {
-          "step": 3,
-          "text": "Echar 75 g de mantequilla a temperatura ambiente en trozos en el vaso mezclador.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 75
-            }
-          ]
-        },
-        {
-          "step": 4,
-          "text": "Añadir 100 g de azúcar.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 100
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Añadir 40 g de cacao sin endulzar.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 40
-            }
-          ]
-        },
-        {
-          "step": 6,
-          "text": "Añadir 1/2 cucharadita de esencia de vainilla.",
-          "settings": []
-        },
-        {
-          "step": 7,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 300,
-              "time_formatted": "5 min",
-              "temperature": 90,
-              "speed": 1
-            }
-          ]
-        },
-        {
-          "step": 8,
-          "text": "Pesar 30 g de harina de repostería en un bol por separado.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 30
-            }
-          ]
-        },
-        {
-          "step": 9,
-          "text": "Pesar 5 g de levadura en polvo con la harina y mezclar.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 5
-            }
-          ]
-        },
-        {
-          "step": 10,
-          "text": "Colocar el accesorio batidor en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Retirar el vaso medidor de la tapa.",
-          "settings": []
-        },
-        {
-          "step": 12,
-          "text": "Durante el paso siguiente, añadir 1 huevo mediano por el orificio de la tapa y, a continuación, incorporar la mezcla de harina y levadura en polvo cucharada a cucharada.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 120,
-              "time_formatted": "2 min",
-              "speed": 4
-            }
-          ]
-        },
-        {
-          "step": 14,
-          "text": "Extender la masa en un molde forrado con papel vegetal y hornear durante 20 minutos en el horno precalentado.",
-          "settings": []
-        },
-        {
-          "step": 15,
-          "text": "Dejar enfriar los brownies en el molde y luego cortarlos en trozos.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 137,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 17,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 10,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 3,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2026-06-24 17:35:51",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/brownies-55",
       "is_paleo": false
     },
     {
@@ -240448,227 +240448,6 @@
       "is_paleo": false
     },
     {
-      "id": 473815,
-      "title": "Lasaña",
-      "author": "Monsieur Cuisine Official",
-      "rating": 4.8,
-      "ratingCount": 9,
-      "prepTime": 30,
-      "totalTime": 104,
-      "difficulty": 2,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Tentempiés",
-        "Platos principales",
-        "Cenas",
-        "Cocina italiana"
-      ],
-      "tags": [
-        "Platos principales",
-        "Cenas",
-        "Cocina italiana"
-      ],
-      "devices": [
-        "MC1.1"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16193428/26232rezeptfotodetails.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "PARA LA SALSA DE CARNE PICADA",
-          "items": [
-            {
-              "qty": "120",
-              "unit": "g",
-              "name": "cebollas",
-              "note": ""
-            },
-            {
-              "qty": "120",
-              "unit": "g",
-              "name": "zanahorias",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "diente",
-              "name": "Ajo",
-              "note": ""
-            },
-            {
-              "qty": "10",
-              "unit": "g",
-              "name": "apio",
-              "note": ""
-            },
-            {
-              "qty": "20",
-              "unit": "g",
-              "name": "aceite de oliva",
-              "note": ""
-            },
-            {
-              "qty": "500",
-              "unit": "g",
-              "name": "carne picada de vacuno",
-              "note": ""
-            },
-            {
-              "qty": "400",
-              "unit": "g",
-              "name": "tomate, troceado, en conserva",
-              "note": ""
-            },
-            {
-              "qty": "500",
-              "unit": "g",
-              "name": "tomate, triturado, en conserva",
-              "note": ""
-            },
-            {
-              "qty": "70",
-              "unit": "g",
-              "name": "concentrado de tomate",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "azúcar",
-              "note": ""
-            },
-            {
-              "qty": "1 ½",
-              "unit": "cucharaditas",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "3",
-              "unit": "pizcas",
-              "name": "pimienta, negra, molida",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "cucharadita",
-              "name": "hierbas, italianas, secas",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "PARA LA SALSA BECHAMEL",
-          "items": [
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            },
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "harina de repostería",
-              "note": ""
-            },
-            {
-              "qty": "500",
-              "unit": "g",
-              "name": "leche (fresca, 3,5 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "sal, para condimentar",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "pimienta, para condimentar",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "nuez moscada, al gusto",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "zumo de limón, al gusto",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "ADEMÁS",
-          "items": [
-            {
-              "qty": "200",
-              "unit": "g",
-              "name": "emmental en una pieza (45 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "15",
-              "unit": "",
-              "name": "hojas de lasaña sin precocer",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "UTENSILIOS",
-          "items": [
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "molde refractorio de 20 x 30 cm",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Mode",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 1146,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 94,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 59,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 60,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2026-03-15 17:23:30",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/lasana-2",
-      "is_paleo": false
-    },
-    {
       "id": 10409084,
       "title": "Lasaña",
       "author": "Monsieur Cuisine Official",
@@ -241323,6 +241102,227 @@
       ],
       "lastUpdated": "2026-06-24 17:46:24",
       "url": "https://www.monsieur-cuisine.com/es/recipe/lasana-14",
+      "is_paleo": false
+    },
+    {
+      "id": 473815,
+      "title": "Lasaña",
+      "author": "Monsieur Cuisine Official",
+      "rating": 4.8,
+      "ratingCount": 9,
+      "prepTime": 30,
+      "totalTime": 104,
+      "difficulty": 2,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Tentempiés",
+        "Platos principales",
+        "Cenas",
+        "Cocina italiana"
+      ],
+      "tags": [
+        "Platos principales",
+        "Cenas",
+        "Cocina italiana"
+      ],
+      "devices": [
+        "MC1.1"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16193428/26232rezeptfotodetails.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "PARA LA SALSA DE CARNE PICADA",
+          "items": [
+            {
+              "qty": "120",
+              "unit": "g",
+              "name": "cebollas",
+              "note": ""
+            },
+            {
+              "qty": "120",
+              "unit": "g",
+              "name": "zanahorias",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "diente",
+              "name": "Ajo",
+              "note": ""
+            },
+            {
+              "qty": "10",
+              "unit": "g",
+              "name": "apio",
+              "note": ""
+            },
+            {
+              "qty": "20",
+              "unit": "g",
+              "name": "aceite de oliva",
+              "note": ""
+            },
+            {
+              "qty": "500",
+              "unit": "g",
+              "name": "carne picada de vacuno",
+              "note": ""
+            },
+            {
+              "qty": "400",
+              "unit": "g",
+              "name": "tomate, troceado, en conserva",
+              "note": ""
+            },
+            {
+              "qty": "500",
+              "unit": "g",
+              "name": "tomate, triturado, en conserva",
+              "note": ""
+            },
+            {
+              "qty": "70",
+              "unit": "g",
+              "name": "concentrado de tomate",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "azúcar",
+              "note": ""
+            },
+            {
+              "qty": "1 ½",
+              "unit": "cucharaditas",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "3",
+              "unit": "pizcas",
+              "name": "pimienta, negra, molida",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "cucharadita",
+              "name": "hierbas, italianas, secas",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "PARA LA SALSA BECHAMEL",
+          "items": [
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            },
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "harina de repostería",
+              "note": ""
+            },
+            {
+              "qty": "500",
+              "unit": "g",
+              "name": "leche (fresca, 3,5 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "sal, para condimentar",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "pimienta, para condimentar",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "nuez moscada, al gusto",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "zumo de limón, al gusto",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "ADEMÁS",
+          "items": [
+            {
+              "qty": "200",
+              "unit": "g",
+              "name": "emmental en una pieza (45 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "15",
+              "unit": "",
+              "name": "hojas de lasaña sin precocer",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "UTENSILIOS",
+          "items": [
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "molde refractorio de 20 x 30 cm",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Mode",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 1146,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 94,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 59,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 60,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2026-03-15 17:23:30",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/lasana-2",
       "is_paleo": false
     },
     {
@@ -279658,100 +279658,6 @@
       "is_paleo": false
     },
     {
-      "id": 474176,
-      "title": "Mousse de chocolate",
-      "author": "Monsieur Cuisine Official",
-      "rating": 1.0,
-      "ratingCount": 1,
-      "prepTime": 20,
-      "totalTime": 140,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Tentempiés",
-        "Postres"
-      ],
-      "tags": [
-        "Postres"
-      ],
-      "devices": [
-        "MC1.1"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16194023/26362rezeptfotodetails.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "4",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            },
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "azúcar",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "pizca",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "250",
-              "unit": "g",
-              "name": "nata líquida (30 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "200",
-              "unit": "g",
-              "name": "chocolate negro (70 % de cacao)",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Mode",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 563,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 37,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 41,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 12,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2025-12-07 18:49:37",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/mousse-de-chocolate-3",
-      "is_paleo": false
-    },
-    {
       "id": 10340950,
       "title": "Mousse de chocolate",
       "author": "Monsieur Cuisine Official",
@@ -280095,6 +280001,100 @@
       ],
       "lastUpdated": "2025-12-12 10:41:45",
       "url": "https://www.monsieur-cuisine.com/es/recipe/mousse-de-chocolate-11",
+      "is_paleo": false
+    },
+    {
+      "id": 474176,
+      "title": "Mousse de chocolate",
+      "author": "Monsieur Cuisine Official",
+      "rating": 1.0,
+      "ratingCount": 1,
+      "prepTime": 20,
+      "totalTime": 140,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Tentempiés",
+        "Postres"
+      ],
+      "tags": [
+        "Postres"
+      ],
+      "devices": [
+        "MC1.1"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16194023/26362rezeptfotodetails.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "4",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            },
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "azúcar",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "pizca",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "250",
+              "unit": "g",
+              "name": "nata líquida (30 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "200",
+              "unit": "g",
+              "name": "chocolate negro (70 % de cacao)",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Mode",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 563,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 37,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 41,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 12,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2025-12-07 18:49:37",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/mousse-de-chocolate-3",
       "is_paleo": false
     },
     {
@@ -453761,241 +453761,6 @@
       "is_paleo": false
     },
     {
-      "id": 454182,
-      "title": "Salsa bechamel",
-      "author": "Monsieur Cuisine Official",
-      "rating": 3.1,
-      "ratingCount": 21,
-      "prepTime": 5,
-      "totalTime": 22,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Tentempiés",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC2.0"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20054748/24386.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            },
-            {
-              "qty": "50",
-              "unit": "g",
-              "name": "harina de repostería",
-              "note": ""
-            },
-            {
-              "qty": "500",
-              "unit": "g",
-              "name": "leche (fresca, 3,5 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "sal, para condimentar",
-              "note": ""
-            },
-            {
-              "qty": "",
-              "unit": "",
-              "name": "pimienta, para condimentar",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "pizca",
-              "name": "nuez moscada, molida",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "zumo de limón, al gusto",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Trocee 50 g de mantequilla y échela en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 50
-            }
-          ]
-        },
-        {
-          "step": 2,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 180,
-              "time_formatted": "3 min",
-              "temperature": 90,
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 3,
-          "text": "Añada 50 g de harina.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 50
-            }
-          ]
-        },
-        {
-          "step": 4,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 6
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Empuje los restos hacia abajo con la espátula.",
-          "settings": []
-        },
-        {
-          "step": 6,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 240,
-              "time_formatted": "4 min",
-              "temperature": 100,
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 7,
-          "text": "Vierta 500 g de leche.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 500
-            }
-          ]
-        },
-        {
-          "step": 8,
-          "text": "Retire el medidor de la tapa del vaso.",
-          "settings": []
-        },
-        {
-          "step": 9,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 600,
-              "time_formatted": "10 min",
-              "temperature": 90,
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 10,
-          "text": "Sazone la salsa al gusto con sal, pimienta, nuez moscada y zumo de limón.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Empuje los restos hacia abajo con la espátula.",
-          "settings": []
-        },
-        {
-          "step": 12,
-          "text": "Ponga el medidor en la tapa del vaso.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 5,
-              "time_formatted": "5 s",
-              "speed": 5
-            }
-          ]
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 205,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 16,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 13,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 7,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2025-12-10 11:37:55",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/salsa-bechamel",
-      "is_paleo": false
-    },
-    {
       "id": 10343138,
       "title": "Salsa Bechamel",
       "author": "Monsieur Cuisine Official",
@@ -454233,6 +453998,241 @@
       ],
       "lastUpdated": "2025-12-01 09:26:48",
       "url": "https://www.monsieur-cuisine.com/es/recipe/salsa-bechamel-6",
+      "is_paleo": false
+    },
+    {
+      "id": 454182,
+      "title": "Salsa bechamel",
+      "author": "Monsieur Cuisine Official",
+      "rating": 3.1,
+      "ratingCount": 21,
+      "prepTime": 5,
+      "totalTime": 22,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Tentempiés",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC2.0"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20054748/24386.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            },
+            {
+              "qty": "50",
+              "unit": "g",
+              "name": "harina de repostería",
+              "note": ""
+            },
+            {
+              "qty": "500",
+              "unit": "g",
+              "name": "leche (fresca, 3,5 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "sal, para condimentar",
+              "note": ""
+            },
+            {
+              "qty": "",
+              "unit": "",
+              "name": "pimienta, para condimentar",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "pizca",
+              "name": "nuez moscada, molida",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "zumo de limón, al gusto",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Trocee 50 g de mantequilla y échela en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 180,
+              "time_formatted": "3 min",
+              "temperature": 90,
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "text": "Añada 50 g de harina.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Empuje los restos hacia abajo con la espátula.",
+          "settings": []
+        },
+        {
+          "step": 6,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 240,
+              "time_formatted": "4 min",
+              "temperature": 100,
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "text": "Vierta 500 g de leche.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "text": "Retire el medidor de la tapa del vaso.",
+          "settings": []
+        },
+        {
+          "step": 9,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 600,
+              "time_formatted": "10 min",
+              "temperature": 90,
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "text": "Sazone la salsa al gusto con sal, pimienta, nuez moscada y zumo de limón.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Empuje los restos hacia abajo con la espátula.",
+          "settings": []
+        },
+        {
+          "step": 12,
+          "text": "Ponga el medidor en la tapa del vaso.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 5,
+              "time_formatted": "5 s",
+              "speed": 5
+            }
+          ]
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 205,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 16,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 13,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 7,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2025-12-10 11:37:55",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/salsa-bechamel",
       "is_paleo": false
     },
     {
