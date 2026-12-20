@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-13T18:55:17.378387+00:00",
+    "generatedAt": "2026-12-20T09:58:49.992077+00:00",
     "totalRecipes": 2015,
     "language": "es-ES",
     "device": "all",
@@ -161967,6 +161967,230 @@
       "is_paleo": false
     },
     {
+      "id": 460210,
+      "title": "Espaguetis a la carbonara",
+      "author": "Monsieur Cuisine Official",
+      "rating": 4.8,
+      "ratingCount": 6,
+      "prepTime": 15,
+      "totalTime": 15,
+      "difficulty": 1,
+      "portions": 4,
+      "portionUnit": "porciones",
+      "categories": [
+        "Platos principales",
+        "Cenas"
+      ],
+      "tags": [
+        "Cenas"
+      ],
+      "devices": [
+        "MC2.0"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20110425/24986rezeptfoto.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "350",
+              "unit": "g",
+              "name": "espaguetis",
+              "note": ""
+            },
+            {
+              "qty": "¼",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "200",
+              "unit": "g",
+              "name": "pecorino en una pieza (48 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos, frescos",
+              "note": ""
+            },
+            {
+              "qty": "4",
+              "unit": "",
+              "name": "yema de huevo mediano, fresco",
+              "note": ""
+            },
+            {
+              "qty": "2",
+              "unit": "pizcas",
+              "name": "pimienta, negra, molida",
+              "note": ""
+            },
+            {
+              "qty": "150",
+              "unit": "g",
+              "name": "panceta en una pieza, entreverada",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Pese 350 g de espaguetis.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "text": "Cueza los espaguetis con ¼ de cdta. de sal según las indicaciones del envase. Cuando añada sal, tenga en cuenta que la pasta ya quedará bien sazonada gracias a la panceta y al pecorino.",
+          "settings": []
+        },
+        {
+          "step": 3,
+          "text": "Trocee 200 g de queso pecorino y échelo en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Reserve la mitad del pecorino en un cuenco.",
+          "settings": []
+        },
+        {
+          "step": 6,
+          "text": "Ponga en el vaso 1 huevo mediano, 4 yemas de huevos medianos y 2 buenas pizcas de pimienta.",
+          "settings": []
+        },
+        {
+          "step": 7,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "text": "Pase la salsa de queso y huevo a una fuente y lave el vaso.",
+          "settings": []
+        },
+        {
+          "step": 9,
+          "text": "Corte 150 g de panceta entreverada en dados o tiras y póngalas en el vaso.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 150
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "text": "Retire el medidor de la tapa del vaso.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Mode",
+          "settings": [
+            {
+              "mode": "roasting",
+              "mode_name": "Rehogar / Sofreír",
+              "reverse": false,
+              "time_sec": 420,
+              "time_formatted": "7 min",
+              "temperature": 130
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "text": "Deje que la panceta se entibie sobre papel de cocina.",
+          "settings": []
+        },
+        {
+          "step": 13,
+          "text": "Ponga la panceta en la fuente y mézclela bien con la salsa.",
+          "settings": []
+        },
+        {
+          "step": 14,
+          "text": "Escurra la pasta, échela también en la fuente y mézclelo todo bien.",
+          "settings": []
+        },
+        {
+          "step": 15,
+          "text": "Sirva los espaguetis a la carbonara enseguida, con el pecorino reservado y pimienta por encima.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 713,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 71,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 30,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2024-12-07 10:08:59",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/espaguetis-a-la-carbonara-2",
+      "is_paleo": false
+    },
+    {
       "id": 10355593,
       "title": "Espaguetis a la carbonara",
       "author": "Monsieur Cuisine Official",
@@ -162195,230 +162419,6 @@
       ],
       "lastUpdated": "2026-01-14 11:52:12",
       "url": "https://www.monsieur-cuisine.com/es/recipe/spaghetti-alla-carbonara-20",
-      "is_paleo": false
-    },
-    {
-      "id": 460210,
-      "title": "Espaguetis a la carbonara",
-      "author": "Monsieur Cuisine Official",
-      "rating": 4.8,
-      "ratingCount": 6,
-      "prepTime": 15,
-      "totalTime": 15,
-      "difficulty": 1,
-      "portions": 4,
-      "portionUnit": "porciones",
-      "categories": [
-        "Platos principales",
-        "Cenas"
-      ],
-      "tags": [
-        "Cenas"
-      ],
-      "devices": [
-        "MC2.0"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/20110425/24986rezeptfoto.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "350",
-              "unit": "g",
-              "name": "espaguetis",
-              "note": ""
-            },
-            {
-              "qty": "¼",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "200",
-              "unit": "g",
-              "name": "pecorino en una pieza (48 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos, frescos",
-              "note": ""
-            },
-            {
-              "qty": "4",
-              "unit": "",
-              "name": "yema de huevo mediano, fresco",
-              "note": ""
-            },
-            {
-              "qty": "2",
-              "unit": "pizcas",
-              "name": "pimienta, negra, molida",
-              "note": ""
-            },
-            {
-              "qty": "150",
-              "unit": "g",
-              "name": "panceta en una pieza, entreverada",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Pese 350 g de espaguetis.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 350
-            }
-          ]
-        },
-        {
-          "step": 2,
-          "text": "Cueza los espaguetis con ¼ de cdta. de sal según las indicaciones del envase. Cuando añada sal, tenga en cuenta que la pasta ya quedará bien sazonada gracias a la panceta y al pecorino.",
-          "settings": []
-        },
-        {
-          "step": 3,
-          "text": "Trocee 200 g de queso pecorino y échelo en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 200
-            }
-          ]
-        },
-        {
-          "step": 4,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 10
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Reserve la mitad del pecorino en un cuenco.",
-          "settings": []
-        },
-        {
-          "step": 6,
-          "text": "Ponga en el vaso 1 huevo mediano, 4 yemas de huevos medianos y 2 buenas pizcas de pimienta.",
-          "settings": []
-        },
-        {
-          "step": 7,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 5
-            }
-          ]
-        },
-        {
-          "step": 8,
-          "text": "Pase la salsa de queso y huevo a una fuente y lave el vaso.",
-          "settings": []
-        },
-        {
-          "step": 9,
-          "text": "Corte 150 g de panceta entreverada en dados o tiras y póngalas en el vaso.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 150
-            }
-          ]
-        },
-        {
-          "step": 10,
-          "text": "Retire el medidor de la tapa del vaso.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Mode",
-          "settings": [
-            {
-              "mode": "roasting",
-              "mode_name": "Rehogar / Sofreír",
-              "reverse": false,
-              "time_sec": 420,
-              "time_formatted": "7 min",
-              "temperature": 130
-            }
-          ]
-        },
-        {
-          "step": 12,
-          "text": "Deje que la panceta se entibie sobre papel de cocina.",
-          "settings": []
-        },
-        {
-          "step": 13,
-          "text": "Ponga la panceta en la fuente y mézclela bien con la salsa.",
-          "settings": []
-        },
-        {
-          "step": 14,
-          "text": "Escurra la pasta, échela también en la fuente y mézclelo todo bien.",
-          "settings": []
-        },
-        {
-          "step": 15,
-          "text": "Sirva los espaguetis a la carbonara enseguida, con el pecorino reservado y pimienta por encima.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 713,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 71,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 35,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 30,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2024-12-07 10:08:59",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/espaguetis-a-la-carbonara-2",
       "is_paleo": false
     },
     {
