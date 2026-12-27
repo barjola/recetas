@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T09:58:49.992077+00:00",
+    "generatedAt": "2026-12-27T11:00:08.663072+00:00",
     "totalRecipes": 2015,
     "language": "es-ES",
     "device": "all",
@@ -107658,184 +107658,6 @@
       "is_paleo": false
     },
     {
-      "id": 10073127,
-      "title": "Corderito de Pascua hecho de panecillos rellenos",
-      "author": "Monsieur Cuisine Official",
-      "rating": 0.0,
-      "ratingCount": 0,
-      "prepTime": 30,
-      "totalTime": 185,
-      "difficulty": 2,
-      "portions": 1,
-      "portionUnit": "Porciones",
-      "categories": [
-        "Tentempiés",
-        "Respostería",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Respostería",
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC1.1"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/media-service-upload/images/20230309014402/_uV1x-94b496e5a1b8e6d1642a849d73e71cc8-28962rezeptfoto.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "PARA LA MASA",
-          "items": [
-            {
-              "qty": "220",
-              "unit": "g",
-              "name": "leche (fresca, 3,5 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "80",
-              "unit": "g",
-              "name": "mantequilla",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "azúcar",
-              "note": ""
-            },
-            {
-              "qty": "40",
-              "unit": "g",
-              "name": "levadura, fresca",
-              "note": ""
-            },
-            {
-              "qty": "500",
-              "unit": "g",
-              "name": "harina de repostería",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "PARA EL RELLENO",
-          "items": [
-            {
-              "qty": "3",
-              "unit": "",
-              "name": "huevos medianos",
-              "note": ""
-            },
-            {
-              "qty": "75",
-              "unit": "g",
-              "name": "emmental en una pieza (45 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "75",
-              "unit": "g",
-              "name": "queso feta en una pieza (45 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "75",
-              "unit": "g",
-              "name": "queso fresco natural (extragraso)",
-              "note": ""
-            },
-            {
-              "qty": "20",
-              "unit": "g",
-              "name": "hierbas, variadas (congeladas)",
-              "note": ""
-            },
-            {
-              "qty": "1/2",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "1/4",
-              "unit": "cucharadita",
-              "name": "pimienta, negra, molida",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "title": "ADEMÁS",
-          "items": [
-            {
-              "qty": "1",
-              "unit": "",
-              "name": "yema de huevo mediano",
-              "note": ""
-            },
-            {
-              "qty": "10",
-              "unit": "g",
-              "name": "leche (fresca, 3,5 % M.G.)",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "aceitunas, negras, deshuesadas",
-              "note": ""
-            },
-            {
-              "qty": "5",
-              "unit": "g",
-              "name": "tomates, secos",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 3355,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 380,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 146,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 128,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2024-03-06 12:56:21",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/corderito-de-pascua-hecho-de-panecillos-rellenos",
-      "is_paleo": false
-    },
-    {
       "id": 10052106,
       "title": "Corderito de Pascua hecho de panecillos rellenos",
       "author": "Monsieur Cuisine Official",
@@ -108351,6 +108173,184 @@
       ],
       "lastUpdated": "2024-03-06 12:56:04",
       "url": "https://www.monsieur-cuisine.com/es/recipe/corderito-de-pascua-hecho-de-panecillos-rellenos-1",
+      "is_paleo": false
+    },
+    {
+      "id": 10073127,
+      "title": "Corderito de Pascua hecho de panecillos rellenos",
+      "author": "Monsieur Cuisine Official",
+      "rating": 0.0,
+      "ratingCount": 0,
+      "prepTime": 30,
+      "totalTime": 185,
+      "difficulty": 2,
+      "portions": 1,
+      "portionUnit": "Porciones",
+      "categories": [
+        "Tentempiés",
+        "Respostería",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Respostería",
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC1.1"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/media-service-upload/images/20230309014402/_uV1x-94b496e5a1b8e6d1642a849d73e71cc8-28962rezeptfoto.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "PARA LA MASA",
+          "items": [
+            {
+              "qty": "220",
+              "unit": "g",
+              "name": "leche (fresca, 3,5 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "80",
+              "unit": "g",
+              "name": "mantequilla",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "azúcar",
+              "note": ""
+            },
+            {
+              "qty": "40",
+              "unit": "g",
+              "name": "levadura, fresca",
+              "note": ""
+            },
+            {
+              "qty": "500",
+              "unit": "g",
+              "name": "harina de repostería",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "PARA EL RELLENO",
+          "items": [
+            {
+              "qty": "3",
+              "unit": "",
+              "name": "huevos medianos",
+              "note": ""
+            },
+            {
+              "qty": "75",
+              "unit": "g",
+              "name": "emmental en una pieza (45 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "75",
+              "unit": "g",
+              "name": "queso feta en una pieza (45 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "75",
+              "unit": "g",
+              "name": "queso fresco natural (extragraso)",
+              "note": ""
+            },
+            {
+              "qty": "20",
+              "unit": "g",
+              "name": "hierbas, variadas (congeladas)",
+              "note": ""
+            },
+            {
+              "qty": "1/2",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "1/4",
+              "unit": "cucharadita",
+              "name": "pimienta, negra, molida",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "ADEMÁS",
+          "items": [
+            {
+              "qty": "1",
+              "unit": "",
+              "name": "yema de huevo mediano",
+              "note": ""
+            },
+            {
+              "qty": "10",
+              "unit": "g",
+              "name": "leche (fresca, 3,5 % M.G.)",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "aceitunas, negras, deshuesadas",
+              "note": ""
+            },
+            {
+              "qty": "5",
+              "unit": "g",
+              "name": "tomates, secos",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 3355,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 380,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 146,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 128,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2024-03-06 12:56:21",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/corderito-de-pascua-hecho-de-panecillos-rellenos",
       "is_paleo": false
     },
     {
@@ -486769,6 +486769,319 @@
       "is_paleo": false
     },
     {
+      "id": 10340762,
+      "title": "Sopa de ajo mallorquina",
+      "author": "Monsieur Cuisine Official",
+      "rating": 0.0,
+      "ratingCount": 0,
+      "prepTime": 15,
+      "totalTime": 47,
+      "difficulty": 1,
+      "portions": 2,
+      "portionUnit": "raciones",
+      "categories": [
+        "Sopas y cremas & guisos",
+        "Entrantes",
+        "Cocina española",
+        "Vegetariano"
+      ],
+      "tags": [
+        "Entrantes",
+        "Cocina española",
+        "Vegetariano"
+      ],
+      "devices": [
+        "MC0.5"
+      ],
+      "image": "https://mc-web-content-cdn.tecpal.com/media-service-upload/images/20250327015627/Mallorquinische_Knoblauchsuppe_thumbnail.jpg",
+      "description": "",
+      "tips": "",
+      "ingredients": [
+        {
+          "title": "",
+          "items": [
+            {
+              "qty": "2",
+              "unit": "",
+              "name": "pan de molde en rebanadas",
+              "note": ""
+            },
+            {
+              "qty": "6",
+              "unit": "",
+              "name": "dientes de ajos",
+              "note": ""
+            },
+            {
+              "qty": "20",
+              "unit": "g",
+              "name": "aceite de oliva",
+              "note": ""
+            },
+            {
+              "qty": "150",
+              "unit": "g",
+              "name": "tomates",
+              "note": ""
+            },
+            {
+              "qty": "15",
+              "unit": "g",
+              "name": "concentrado de tomate",
+              "note": ""
+            },
+            {
+              "qty": "500",
+              "unit": "g",
+              "name": "caldo de verduras, casero",
+              "note": ""
+            },
+            {
+              "qty": "1/2",
+              "unit": "cucharadita",
+              "name": "sal",
+              "note": ""
+            },
+            {
+              "qty": "2",
+              "unit": "pizcas",
+              "name": "pimienta, negra, molida",
+              "note": ""
+            },
+            {
+              "qty": "10",
+              "unit": "g",
+              "name": "zumo de limón",
+              "note": ""
+            },
+            {
+              "qty": "1",
+              "unit": "cucharadita",
+              "name": "perejil, picado",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "text": "Poner 2 rebanadas de pan tostado cortadas en trozos de 2 cm en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 2,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 5,
+              "time_formatted": "5 s",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "text": "Pelar 6 dientes de ajos e introducir en el vaso mezclador.",
+          "settings": []
+        },
+        {
+          "step": 4,
+          "text": "Añadir 20 g de aceite de oliva.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "text": "Retirar el cubilete de la tapa.",
+          "settings": []
+        },
+        {
+          "step": 6,
+          "text": "Rehogar",
+          "settings": [
+            {
+              "mode": "roasting",
+              "mode_name": "Rehogar / Sofreír",
+              "reverse": false,
+              "time_sec": 300,
+              "time_formatted": "5 min",
+              "temperature": 120
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "text": "Lavar 150 g de tomates, secar, cortar en cuartos, quitar el tallo e introducir en el vaso mezclador.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 150
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "text": "Añadir 15 g de concentrado de tomate.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "text": "Añadir 500 g de caldo de verduras tibio preparado.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "text": "Añadir 1/2 cucharadita de sal y 2 pizcas de pimienta negra molida.",
+          "settings": []
+        },
+        {
+          "step": 11,
+          "text": "Insertar el cubilete en la tapa.",
+          "settings": []
+        },
+        {
+          "step": 12,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 1500,
+              "time_formatted": "25 min",
+              "temperature": 100,
+              "speed": 1
+            }
+          ]
+        },
+        {
+          "step": 13,
+          "text": "En el siguiente paso, aumentar gradualmente la velocidad a nivel 10 de forma autónoma.",
+          "settings": []
+        },
+        {
+          "step": 14,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 60,
+              "time_formatted": "1 min",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "text": "Poner 10 g de zumo de limón en el vaso mezclador.",
+          "settings": [
+            {
+              "mode": "scale",
+              "mode_name": "Báscula",
+              "reverse": false,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "text": "Añadir 1 cucharadita de perejil picado.",
+          "settings": []
+        },
+        {
+          "step": 17,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 20,
+              "time_formatted": "20 s",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "text": "Volver a sazonar al gusto con sal y pimienta negra molida.",
+          "settings": []
+        },
+        {
+          "step": 19,
+          "text": "COCCIÓN PERSONALIZADA",
+          "settings": [
+            {
+              "mode": "customized",
+              "mode_name": "Manual",
+              "reverse": false,
+              "time_sec": 12,
+              "time_formatted": "12 s",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "text": "Servir la sopa caliente.",
+          "settings": []
+        }
+      ],
+      "nutrients": [
+        {
+          "name": "Calories",
+          "amount": 268,
+          "unit": "kcal"
+        },
+        {
+          "name": "Carbohydrate",
+          "amount": 26,
+          "unit": "g"
+        },
+        {
+          "name": "Fat",
+          "amount": 16,
+          "unit": "g"
+        },
+        {
+          "name": "Protein",
+          "amount": 6,
+          "unit": "g"
+        }
+      ],
+      "lastUpdated": "2025-12-11 12:44:49",
+      "url": "https://www.monsieur-cuisine.com/es/recipe/sopa-de-ajo-mallorquina-2",
+      "is_paleo": false
+    },
+    {
       "id": 10179457,
       "title": "Sopa de ajo mallorquina",
       "author": "Monsieur Cuisine Official",
@@ -487244,319 +487557,6 @@
       ],
       "lastUpdated": "2026-04-12 10:27:21",
       "url": "https://www.monsieur-cuisine.com/es/recipe/sopa-de-ajo-mallorquina",
-      "is_paleo": false
-    },
-    {
-      "id": 10340762,
-      "title": "Sopa de ajo mallorquina",
-      "author": "Monsieur Cuisine Official",
-      "rating": 0.0,
-      "ratingCount": 0,
-      "prepTime": 15,
-      "totalTime": 47,
-      "difficulty": 1,
-      "portions": 2,
-      "portionUnit": "raciones",
-      "categories": [
-        "Sopas y cremas & guisos",
-        "Entrantes",
-        "Cocina española",
-        "Vegetariano"
-      ],
-      "tags": [
-        "Entrantes",
-        "Cocina española",
-        "Vegetariano"
-      ],
-      "devices": [
-        "MC0.5"
-      ],
-      "image": "https://mc-web-content-cdn.tecpal.com/media-service-upload/images/20250327015627/Mallorquinische_Knoblauchsuppe_thumbnail.jpg",
-      "description": "",
-      "tips": "",
-      "ingredients": [
-        {
-          "title": "",
-          "items": [
-            {
-              "qty": "2",
-              "unit": "",
-              "name": "pan de molde en rebanadas",
-              "note": ""
-            },
-            {
-              "qty": "6",
-              "unit": "",
-              "name": "dientes de ajos",
-              "note": ""
-            },
-            {
-              "qty": "20",
-              "unit": "g",
-              "name": "aceite de oliva",
-              "note": ""
-            },
-            {
-              "qty": "150",
-              "unit": "g",
-              "name": "tomates",
-              "note": ""
-            },
-            {
-              "qty": "15",
-              "unit": "g",
-              "name": "concentrado de tomate",
-              "note": ""
-            },
-            {
-              "qty": "500",
-              "unit": "g",
-              "name": "caldo de verduras, casero",
-              "note": ""
-            },
-            {
-              "qty": "1/2",
-              "unit": "cucharadita",
-              "name": "sal",
-              "note": ""
-            },
-            {
-              "qty": "2",
-              "unit": "pizcas",
-              "name": "pimienta, negra, molida",
-              "note": ""
-            },
-            {
-              "qty": "10",
-              "unit": "g",
-              "name": "zumo de limón",
-              "note": ""
-            },
-            {
-              "qty": "1",
-              "unit": "cucharadita",
-              "name": "perejil, picado",
-              "note": ""
-            }
-          ]
-        }
-      ],
-      "steps": [
-        {
-          "step": 1,
-          "text": "Poner 2 rebanadas de pan tostado cortadas en trozos de 2 cm en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 2,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 5,
-              "time_formatted": "5 s",
-              "speed": 9
-            }
-          ]
-        },
-        {
-          "step": 3,
-          "text": "Pelar 6 dientes de ajos e introducir en el vaso mezclador.",
-          "settings": []
-        },
-        {
-          "step": 4,
-          "text": "Añadir 20 g de aceite de oliva.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 20
-            }
-          ]
-        },
-        {
-          "step": 5,
-          "text": "Retirar el cubilete de la tapa.",
-          "settings": []
-        },
-        {
-          "step": 6,
-          "text": "Rehogar",
-          "settings": [
-            {
-              "mode": "roasting",
-              "mode_name": "Rehogar / Sofreír",
-              "reverse": false,
-              "time_sec": 300,
-              "time_formatted": "5 min",
-              "temperature": 120
-            }
-          ]
-        },
-        {
-          "step": 7,
-          "text": "Lavar 150 g de tomates, secar, cortar en cuartos, quitar el tallo e introducir en el vaso mezclador.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 150
-            }
-          ]
-        },
-        {
-          "step": 8,
-          "text": "Añadir 15 g de concentrado de tomate.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 15
-            }
-          ]
-        },
-        {
-          "step": 9,
-          "text": "Añadir 500 g de caldo de verduras tibio preparado.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 500
-            }
-          ]
-        },
-        {
-          "step": 10,
-          "text": "Añadir 1/2 cucharadita de sal y 2 pizcas de pimienta negra molida.",
-          "settings": []
-        },
-        {
-          "step": 11,
-          "text": "Insertar el cubilete en la tapa.",
-          "settings": []
-        },
-        {
-          "step": 12,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 1500,
-              "time_formatted": "25 min",
-              "temperature": 100,
-              "speed": 1
-            }
-          ]
-        },
-        {
-          "step": 13,
-          "text": "En el siguiente paso, aumentar gradualmente la velocidad a nivel 10 de forma autónoma.",
-          "settings": []
-        },
-        {
-          "step": 14,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 60,
-              "time_formatted": "1 min",
-              "speed": 6
-            }
-          ]
-        },
-        {
-          "step": 15,
-          "text": "Poner 10 g de zumo de limón en el vaso mezclador.",
-          "settings": [
-            {
-              "mode": "scale",
-              "mode_name": "Báscula",
-              "reverse": false,
-              "weight": 10
-            }
-          ]
-        },
-        {
-          "step": 16,
-          "text": "Añadir 1 cucharadita de perejil picado.",
-          "settings": []
-        },
-        {
-          "step": 17,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 20,
-              "time_formatted": "20 s",
-              "speed": 3
-            }
-          ]
-        },
-        {
-          "step": 18,
-          "text": "Volver a sazonar al gusto con sal y pimienta negra molida.",
-          "settings": []
-        },
-        {
-          "step": 19,
-          "text": "COCCIÓN PERSONALIZADA",
-          "settings": [
-            {
-              "mode": "customized",
-              "mode_name": "Manual",
-              "reverse": false,
-              "time_sec": 12,
-              "time_formatted": "12 s",
-              "speed": 2
-            }
-          ]
-        },
-        {
-          "step": 20,
-          "text": "Servir la sopa caliente.",
-          "settings": []
-        }
-      ],
-      "nutrients": [
-        {
-          "name": "Calories",
-          "amount": 268,
-          "unit": "kcal"
-        },
-        {
-          "name": "Carbohydrate",
-          "amount": 26,
-          "unit": "g"
-        },
-        {
-          "name": "Fat",
-          "amount": 16,
-          "unit": "g"
-        },
-        {
-          "name": "Protein",
-          "amount": 6,
-          "unit": "g"
-        }
-      ],
-      "lastUpdated": "2025-12-11 12:44:49",
-      "url": "https://www.monsieur-cuisine.com/es/recipe/sopa-de-ajo-mallorquina-2",
       "is_paleo": false
     },
     {
